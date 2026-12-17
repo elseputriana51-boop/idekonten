@@ -1,0 +1,6 @@
+{
+  "name": "IdeKonten",
+  "description": "Aplikasi pencatat dan perancang ide konten untuk kreator Instagram, WhatsApp, dan Threads dengan database lokal, bank hook, jadwal tayang, dan mode gelap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
